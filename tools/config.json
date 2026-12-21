@@ -1,0 +1,33 @@
+{
+ "n": 3644,
+ "name": "Deserts & Dunes Field Practice Coach",
+ "function": "plans a gentle field-practice routine for desert crossings: sessions, waypoints, review time and a 4-week goal",
+ "palette": "#fbbf24",
+ "layout": "dial",
+ "port": 36440,
+ "defaults": [
+  3.0,
+  60.0,
+  8.0,
+  25.0
+ ],
+ "result": [
+  3.0,
+  24.0,
+  45.0,
+  12.0
+ ],
+ "inputs": [
+  "Practice sessions per week",
+  "Minutes per session",
+  "Waypoints per session",
+  "Review share (%)"
+ ],
+ "outputs": [
+  "Practice hours per week",
+  "Waypoints per week",
+  "Review minutes per week",
+  "4-week sessions goal"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M8 88 #fbbf2438 48 74 44 112 78 L112 104 H8Z\" fill=\"#fbbf24\"/><path d=\"M22 84 #fbbf2448 56 76 54 100 76\" fill=\"none\" stroke=\"#0b0f14\" stroke-width=\"5\" opacity=\".45\"/><circle cx=\"92\" cy=\"26\" r=\"12\" fill=\"#fbbf24\" opacity=\".75\"/></svg>"
+}
